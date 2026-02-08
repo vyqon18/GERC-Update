@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gujarat Renewable Energy Snapshot | VYQON Research</title>
+
+  <meta name="description"
+        content="Gujarat Renewable Energy Snapshot (2025–Feb 2026) — Policy, procurement and grid integration rules for hybrid and BESS projects. Prepared by VYQON Research Pvt. Ltd." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gujarat Renewable Energy Snapshot | VYQON Research" />
+  <meta property="og:description" content="Policy, RfS and grid rules shaping hybrid + BESS projects in Gujarat." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image"
+        content="https://www.energetica-india.net/images/noticias/v9UbyaEpWAXFaFdfxRtyMzqoA04QObBLvcLgoihBn8HGb5YbnLnb3.jpg" />
+
+  <meta name="theme-color" content="#0b1220" />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1a33;
+      --text:#e7ecff;
+      --muted:#a8b3d9;
+      --accent:#62d0ff;
+      --accent2:#7cffc7;
+      --warn:#ffcc66;
+      --danger:#ff6b6b;
+      --border:rgba(255,255,255,.1);
+      --radius:16px;
+      --shadow:0 12px 30px rgba(0,0,0,.35);
+      --max:1120px;
+      --sans:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(900px 450px at 10% -10%, rgba(98,208,255,.18), transparent 60%),
+        radial-gradient(900px 450px at 90% 10%, rgba(124,255,199,.14), transparent 60%),
+        linear-gradient(180deg,var(--bg),#060a14 70%);
+    }
+
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{max-width:var(--max);margin:auto;padding:24px}
+
+    /* ---------- HEADER / BRANDING ---------- */
+    header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      backdrop-filter:blur(10px);
+      background:rgba(6,10,20,.65);
+      border-bottom:1px solid var(--border);
+    }
+
+    .header-inner{
+      max-width:var(--max);
+      margin:auto;
+      padding:14px 24px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .logo{
+      width:40px;
+      height:40px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      box-shadow:0 0 25px rgba(98,208,255,.35);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:800;
+      color:#00121f;
+      letter-spacing:.5px;
+    }
+
+    .brand h1{
+      margin:0;
+      font-size:15px;
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+
+    .brand small{
+      display:block;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    nav{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+
+    nav a{
+      font-size:12px;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.1);
+      color:var(--muted);
+    }
+
+    nav a:hover{
+      color:var(--text);
+      border-color:rgba(98,208,255,.35);
+      text-decoration:none;
+    }
+
+    /* ---------- CARDS ---------- */
+    .card{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+
+    .pad{padding:20px}
+
+    .hero{
+      display:grid;
+      grid-template-columns:1.3fr .7fr;
+      gap:18px;
+      margin-top:18px;
+    }
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+    }
+
+    h2{margin:10px 0;font-size:28px;line-height:1.2}
+    p{color:var(--muted);line-height:1.65}
+
+    .pill{
+      display:inline-block;
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+      margin-right:6px;
+    }
+
+    .stat{
+      padding:14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(12,22,44,.6);
+      margin-bottom:10px;
+    }
+
+    .section{margin-top:22px}
+
+    .section h3{margin:0 0 10px;font-size:16px}
+
+    ul{padding-left:18px;color:var(--muted);line-height:1.65}
+
+    /* ---------- BRAND CALLOUT ---------- */
+    .brand-callout{
+      margin-top:24px;
+      padding:18px;
+      border-radius:16px;
+      border:1px solid rgba(124,255,199,.35);
+      background:rgba(124,255,199,.08);
+    }
+
+    .brand-callout h4{
+      margin:0 0 6px;
+      font-size:15px;
+      color:#d9fff1;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer{
+      margin-top:30px;
+      padding-top:16px;
+      border-top:1px solid var(--border);
+      color:var(--muted);
+      font-size:12px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:space-between;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <!-- Replace VQ with your logo image later if you want -->
+      <div class="logo">VQ</div>
+      <div>
+        <h1>VYQON Research Pvt. Ltd.</h1>
+        <small>Energy Transition • Clean Power • Storage • Grid Advisory</small>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#snapshot">Snapshot</a>
+      <a href="#policy">Policy</a>
+      <a href="#rfs">RfS</a>
+      <a href="#circulars">Circulars</a>
+      <a href="#risks">Risk Checklist</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero" id="snapshot">
+    <div class="card pad">
+      <span class="pill">2025 – Feb 2026</span>
+      <span class="pill">Hybrid + BESS Focus</span>
+
+      <h2>Gujarat Renewable Energy Snapshot</h2>
+      <p>
+        Policy, procurement and grid-integration rules in Gujarat are evolving fast.
+        This snapshot distils what is *actually shaping* hybrid and storage-enabled
+        project execution — and where developers and investors are exposed to risk.
+      </p>
+    </div>
+
+    <div>
+      <div class="stat">
+        <b>Why this matters</b><br/>
+        Projects misaligned with metering, charging separation or cut-off dates risk
+        losing incentives.
+      </div>
+      <div class="stat">
+        <b>Who should read</b><br/>
+        Developers • IPPs • Captive consumers • Lenders • EPCs
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT SECTIONS (same substance as earlier version) -->
+  <section class="section card pad" id="policy">
+    <h3>Policy backbone — Gujarat Integrated RE Policy 2025</h3>
+    <ul>
+      <li>Unified framework for solar, wind, hybrid and BESS.</li>
+      <li>Integration of storage with generation planning.</li>
+      <li>Support for captive use, third-party sale and hybrid banking.</li>
+    </ul>
+  </section>
+
+  <section class="section card pad" id="rfs">
+    <h3>RfS shaping practical build rules (Phase-VII BESS)</h3>
+    <ul>
+      <li>Clear delivery points and project-specific metering.</li>
+      <li>Charging separation for shared hybrid infrastructure.</li>
+      <li>RfS terms now acting as de-facto design benchmarks.</li>
+    </ul>
+  </section>
+
+  <section class="section card pad" id="circulars">
+    <h3>Operational circulars filling gaps</h3>
+    <ul>
+      <li>Clarifies captive vs third-party wheeling.</li>
+      <li>Defines hybrid/storage mix limits.</li>
+      <li>Substation-level cut-off dates decide incentive eligibility.</li>
+    </ul>
+  </section>
+
+  <section class="section card pad" id="risks">
+    <h3>Bottom line — execution risk checklist</h3>
+    <ul>
+      <li>Connectivity & delivery point clarity</li>
+      <li>Metering architecture compliance</li>
+      <li>BESS charging-bus separation</li>
+      <li>Hybrid fraction & incentive thresholds</li>
+      <li>Substation-specific cut-off dates</li>
+    </ul>
+  </section>
+
+  <!-- VYQON BRAND CALLOUT -->
+  <section class="brand-callout">
+    <h4>Prepared by VYQON Research Pvt. Ltd.</h4>
+    <p>
+      VYQON Research provides policy interpretation, project structuring,
+      regulatory due-diligence and market intelligence across renewable energy,
+      storage, hybrids and grid-connected clean energy systems in India.
+    </p>
+  </section>
+
+  <section class="section card pad" id="sources">
+    <h3>Sources</h3>
+    <ul>
+      <li><a href="https://guj-epd.gujarat.gov.in/Home/GujaratREPolicy?utm_source=chatgpt.com" target="_blank">Gujarat Integrated Renewable Energy Policy-2025</a></li>
+      <li><a href="https://solarquarter.com/wp-content/uploads/2025/07/1753286163254.pdf?utm_source=chatgpt.com" target="_blank">GUVNL BESS Phase-VII RfS</a></li>
+      <li><a href="https://mercomindia.com/gujarat-regulator-revises-commissioning-timelines-for-renewable-energy-projects?utm_source=chatgpt.com" target="_blank">GERC commissioning timeline revision</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <div>© 2026 VYQON Research Pvt. Ltd.</div>
+    <div>Built for GitHub Pages • Single-file deployment</div>
+  </footer>
+
+</main>
+
+</body>
+</html>
